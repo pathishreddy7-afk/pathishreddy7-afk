@@ -1,16 +1,18 @@
-## Hi there 👋
+### Pathis Reddy
+**B.Tech CSE (AI & ML) Final Year · Sandip University** | Building from-scratch neural networks, applied ML systems, and full-stack apps.
 
-<!--
-**pathishreddy7-afk/pathishreddy7-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Currently building:** A neural network base repository (forward/backprop, optimizers, clean training loops)
+- **Academic capstone:** ML-based crop disease detection
+- **Background:** Diploma in Mechanical Engineering (lateral entry into CS/AI)
+- **Focus:** Python, PyTorch/TensorFlow, FastAPI/Spring Boot, React/Next.js, PostgreSQL, Docker
 
-Here are some ideas to get you started:
+| Layer | Stack |
+| :--- | :--- |
+| **Languages** | Python, Java, C, JavaScript, TypeScript |
+| **AI / ML & CV** | TensorFlow, Keras, PyTorch, OpenCV, Scikit-learn, XGBoost, Pandas, NumPy |
+| **Backend & APIs** | FastAPI, Node.js, Express.js, Spring Boot, REST, GraphQL |
+| **Frontend** | React, Next.js, Angular, Tailwind CSS |
+| **Data & Infra** | PostgreSQL, MongoDB, Redis, Neo4j, TimescaleDB, Docker, Kubernetes, GitHub Actions, AWS, GCP, Azure |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **GitHub:** [@pathishreddy7-afk](https://github.com/pathishreddy7-afk)
+- 
